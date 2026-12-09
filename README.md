@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Deleted code is debugged code.
-> — *Jeff Sickel*
+> Rebooting is the sincerest form of flattery.
+> — *Every Arch user*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [feat\(desktop\): named workspaces, lockscreen clock, bar labels](https://github.com/sahilstha0007/mydotfiles/commit/e3f61349d3526ac8b1a211bcc15f27c38cd3130a)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [refactor\(desktop\): retire ML4W naming, rework eye-care modes](https://github.com/sahilstha0007/mydotfiles/commit/2f1d71767e5a9eeaa6ca1c8f7f12faa3a2f5324f)
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: resolve ffmpeg from PATH first and require libx264; Playwright's build cannot read image2](https://github.com/sahilstha0007/nepali-blocky-reel/commit/584e7283115be9ba0c40f2a5e3b317dab877d154)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(kitty\): new tabs start in home directory](https://github.com/sahilstha0007/mydotfiles/commit/5d7613c940afa7303761cdb08a3ad46efb2ea098)
 - **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): remove weather widgets and service](https://github.com/sahilstha0007/mydotfiles/commit/b115c471dd59599278d80c2622ded9ba86ebe05b)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(hyprland\): use repeat timer and config-set bar autohide for special workspace](https://github.com/sahilstha0007/mydotfiles/commit/65328b02044ae57e78abbced8c07b75b8732a610)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(hyprland\): preserve smart\_auto\_hide across special workspaces](https://github.com/sahilstha0007/mydotfiles/commit/26e4ffd15a3727c2facaac75e452dbc513ed1927)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(bridge\): quote pids when killing app instances](https://github.com/sahilstha0007/mydotfiles/commit/1886dd53864a294579a1378fceebaf295692b39b)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [perf\(nvim\): lazy-load mason-tool installer to restore startup speed](https://github.com/sahilstha0007/mydotfiles/commit/225119f6608520b27553b783526586dd75c00477)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
