@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): install ffmpeg on the runner; surface spawn errors](https://github.com/sahilstha0007/nepali-blocky-reel/commit/14eb996de6aa6749acb956283bef014c66379e0c)
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: raise spawnSync maxBuffer so ffmpeg stderr cannot kill the mux](https://github.com/sahilstha0007/nepali-blocky-reel/commit/932df6e592cb49367ad4379043598edba09a529b)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): remove workspace app-placement \(apps open on current workspace\)](https://github.com/sahilstha0007/mydotfiles/commit/e7db8d864550418b8406ea1eae93394b59f34c51)
 - **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): install static ffmpeg \(full build\) instead of apt](https://github.com/sahilstha0007/nepali-blocky-reel/commit/7931ff7a63d00e940b5d4ada349064f9284c8043)
 - **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): correct active\_border gradient syntax, sync noctalia crispy config](https://github.com/sahilstha0007/mydotfiles/commit/f0f690ecf4924c6e02de35685b907c35c4d11689)
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: use Playwright's bundled ffmpeg; loosen frame-count assert](https://github.com/sahilstha0007/nepali-blocky-reel/commit/17810b0d5c0ce06b3239c62d96fc1c3e0c6c8bfb)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): enforce named-workspace placement on window open](https://github.com/sahilstha0007/mydotfiles/commit/64288dbaaf16f73477d74a5b0a70bc1c03bffb69)
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): pipefail, surface ffmpeg stderr, assert frame count and output](https://github.com/sahilstha0007/nepali-blocky-reel/commit/6d65a275945bd5646fa26ad2e34a82e92e967555)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
