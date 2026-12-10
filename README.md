@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Rebooting is the sincerest form of flattery.
-> — *Every Arch user*
+> Talk is cheap. Show me the code.
+> — *Linus Torvalds*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [feat\(desktop\): named workspaces, lockscreen clock, bar labels](https://github.com/sahilstha0007/mydotfiles/commit/e3f61349d3526ac8b1a211bcc15f27c38cd3130a)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [refactor\(desktop\): retire ML4W naming, rework eye-care modes](https://github.com/sahilstha0007/mydotfiles/commit/2f1d71767e5a9eeaa6ca1c8f7f12faa3a2f5324f)
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: resolve ffmpeg from PATH first and require libx264; Playwright's build cannot read image2](https://github.com/sahilstha0007/nepali-blocky-reel/commit/584e7283115be9ba0c40f2a5e3b317dab877d154)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(kitty\): new tabs start in home directory](https://github.com/sahilstha0007/mydotfiles/commit/5d7613c940afa7303761cdb08a3ad46efb2ea098)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): remove weather widgets and service](https://github.com/sahilstha0007/mydotfiles/commit/b115c471dd59599278d80c2622ded9ba86ebe05b)
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): install static ffmpeg \(full build\) instead of apt](https://github.com/sahilstha0007/nepali-blocky-reel/commit/7931ff7a63d00e940b5d4ada349064f9284c8043)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): correct active\_border gradient syntax, sync noctalia crispy config](https://github.com/sahilstha0007/mydotfiles/commit/f0f690ecf4924c6e02de35685b907c35c4d11689)
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: use Playwright's bundled ffmpeg; loosen frame-count assert](https://github.com/sahilstha0007/nepali-blocky-reel/commit/17810b0d5c0ce06b3239c62d96fc1c3e0c6c8bfb)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): enforce named-workspace placement on window open](https://github.com/sahilstha0007/mydotfiles/commit/64288dbaaf16f73477d74a5b0a70bc1c03bffb69)
+- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): pipefail, surface ffmpeg stderr, assert frame count and output](https://github.com/sahilstha0007/nepali-blocky-reel/commit/6d65a275945bd5646fa26ad2e34a82e92e967555)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
