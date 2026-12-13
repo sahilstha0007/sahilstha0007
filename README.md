@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): install ffmpeg on the runner; surface spawn errors](https://github.com/sahilstha0007/nepali-blocky-reel/commit/14eb996de6aa6749acb956283bef014c66379e0c)
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix: raise spawnSync maxBuffer so ffmpeg stderr cannot kill the mux](https://github.com/sahilstha0007/nepali-blocky-reel/commit/932df6e592cb49367ad4379043598edba09a529b)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): remove workspace app-placement \(apps open on current workspace\)](https://github.com/sahilstha0007/mydotfiles/commit/e7db8d864550418b8406ea1eae93394b59f34c51)
-- **[sahilstha0007/nepali-blocky-reel](https://github.com/sahilstha0007/nepali-blocky-reel)** — [fix\(ci\): install static ffmpeg \(full build\) instead of apt](https://github.com/sahilstha0007/nepali-blocky-reel/commit/7931ff7a63d00e940b5d4ada349064f9284c8043)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(desktop\): correct active\_border gradient syntax, sync noctalia crispy config](https://github.com/sahilstha0007/mydotfiles/commit/f0f690ecf4924c6e02de35685b907c35c4d11689)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [Remove duplicate 3d-science-shorts copy](https://github.com/sahilstha0007/ai-content-creation/commit/4507bffed8d883fe2fa484b1dd6cca8926185f0c)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [chore: keep episode build output out of git](https://github.com/sahilstha0007/ai-content-creation/commit/694185107bf06f028d032af67e6470272b80d301)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [fix\(encode\): reach -14 LUFS with Kokoro's peaky narration](https://github.com/sahilstha0007/ai-content-creation/commit/688c1d2724c7ba49ce1555fa01dffeb775e913ed)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(stack\): realign stale gates with the current config](https://github.com/sahilstha0007/mydotfiles/commit/e57368f942f81bcf58aa9df8d704992380e47a26)
+- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [feat\(zsh\): resolve Windows exes on demand after pruning /mnt from PATH](https://github.com/sahilstha0007/mydotfiles/commit/417f9ecfa6427b4f54c594f76ee3658b05a85a00)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
