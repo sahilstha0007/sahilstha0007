@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
-> — *Anonymous*
+> First, solve the problem. Then, write the code.
+> — *John Johnson*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [Remove duplicate 3d-science-shorts copy](https://github.com/sahilstha0007/ai-content-creation/commit/4507bffed8d883fe2fa484b1dd6cca8926185f0c)
-- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [chore: keep episode build output out of git](https://github.com/sahilstha0007/ai-content-creation/commit/694185107bf06f028d032af67e6470272b80d301)
-- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [fix\(encode\): reach -14 LUFS with Kokoro's peaky narration](https://github.com/sahilstha0007/ai-content-creation/commit/688c1d2724c7ba49ce1555fa01dffeb775e913ed)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [fix\(stack\): realign stale gates with the current config](https://github.com/sahilstha0007/mydotfiles/commit/e57368f942f81bcf58aa9df8d704992380e47a26)
-- **[sahilstha0007/mydotfiles](https://github.com/sahilstha0007/mydotfiles)** — [feat\(zsh\): resolve Windows exes on demand after pruning /mnt from PATH](https://github.com/sahilstha0007/mydotfiles/commit/417f9ecfa6427b4f54c594f76ee3658b05a85a00)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [Inside You: switch to 9:16, fix framing, add cloud stills mode](https://github.com/sahilstha0007/ai-content-creation/commit/f6947e54526f41842037c112ca69fe3d5ec11fed)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [feat: Long Way Down edit from Flow keyframes](https://github.com/sahilstha0007/ai-content-creation/commit/a613cf7e600c92fc97c6032a80d8db181bd72216)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [fix: etna gap frames workflow](https://github.com/sahilstha0007/ai-content-creation/commit/6fbc256668a2117a5202240ef575ed83d8c57d02)
+- **[sahilstha0007/ai-content-creation](https://github.com/sahilstha0007/ai-content-creation)** — [docs: consolidate everything about AI video production into one playbook](https://github.com/sahilstha0007/ai-content-creation/commit/db24b27759794e8c74366f92f5074f69768755fb)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add romeo\_juliet 30s love story and dynamic split render](https://github.com/sahilstha0007/town-story-engine/commit/19f84069bde6cc011196923bf451b5a500ba21e6)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
