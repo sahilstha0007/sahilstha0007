@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Simplicity is prerequisite for reliability.
-> — *Edsger W. Dijkstra*
+> Weeks of coding can save you hours of planning.
+> — *Unknown*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Retry Blender download; cancel duplicate runs](https://github.com/sahilstha0007/town-story-engine/commit/96a58076db429766bf13d18647295e51a428fb79)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Cache/share Blender once per split render, pip cache](https://github.com/sahilstha0007/town-story-engine/commit/a493814530611046a5714e23a913ccd7608bbca4)
-- **[sahilstha0007/roblox-ai-video](https://github.com/sahilstha0007/roblox-ai-video)** — [Add Roblox Studio build script for Blocky Hero scene](https://github.com/sahilstha0007/roblox-ai-video/commit/9119bb0e9126574a099085bda8427ce255d0eb3d)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add elf\_saved\_christmas story with snow cabin and snow house sets](https://github.com/sahilstha0007/town-story-engine/commit/9a999e6f1fa5b94f6db274a6fedc9670cf00d29a)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Restore Blender 4.x compositor path](https://github.com/sahilstha0007/town-story-engine/commit/fe6ed62a8dd7e52a92c7f506d6f6c1f192cb3579)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Export blend v4: VALUE socket type, swap original node last, clear face\_nodes for handler](https://github.com/sahilstha0007/town-story-engine/commit/ca5827fce04284fa910a79475531f5c9c3e8ce01)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Export blend v5: rewire tex Alpha through parallel mix chain \(head skin/face factor\)](https://github.com/sahilstha0007/town-story-engine/commit/aef155c43011ad41c0b882a667e5540d741decab)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Export blend v3: node.id\_data is the node tree itself](https://github.com/sahilstha0007/town-story-engine/commit/9099f7b2efe87ac06c3417fa64a774cbd4375a90)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add five\_minutes\_away and food\_at\_home 30s meme stories](https://github.com/sahilstha0007/town-story-engine/commit/4eaa9706604012f1d28633dd66a06a22aa74d985)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Fix join: normalise part folders to segs/&lt;n&gt;](https://github.com/sahilstha0007/town-story-engine/commit/9ff10a9cf2e7703228aa207a2ea6eaf1e6375b4f)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
