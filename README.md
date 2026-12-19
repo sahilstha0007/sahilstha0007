@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Trigger workflow indexing](https://github.com/sahilstha0007/town-story-render/commit/d2413d7d6ee02f16ee36430b863efa1b4c37abc5)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Jeju Tangerines one-shot: Ae-sun/Gwan-sik two-voice Kokoro narration, tangerine+cabbage props](https://github.com/sahilstha0007/town-story-engine/commit/404f9ce44af913be48c5e88e87cfeb6db8e720cf)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [render-split: auto-split segments into chunk\_frames \(20f default\), add samples/res inputs, raise render timeout to 240m](https://github.com/sahilstha0007/town-story-engine/commit/a0a50bcf65fdf342e79e09985cbe6a88260686b3)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism Chapter 2 and Chapter 3 Roblox story clips](https://github.com/sahilstha0007/town-story-engine/commit/0fae143e94f5a1cb9d2fd980df485962b06bd70b)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add join-runs workflow to assemble multi-run split renders](https://github.com/sahilstha0007/town-story-engine/commit/1f6a11b4e69741fa4cddd0a79c4fea78749e76aa)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Export blend v2: bake faces via keyframed mix values \(image prop not animatable\)](https://github.com/sahilstha0007/town-story-engine/commit/e3b1689673bf02c0b418dc3904aca50c14427e5f)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
