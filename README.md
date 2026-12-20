@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-render/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 4-6 \(R6 cast\): scripts, plans, voice+timings, new store set, 4 new faces, skip voice regen when com](https://github.com/sahilstha0007/town-story-engine/commit/e3b47bd1cfc446cfac953a22206cf572d788fd99)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 7-9 \(R6 cast\): scripts, plans, voice+timings, new faces \(daniel\_confused, vasco\_shock\)](https://github.com/sahilstha0007/town-story-render/commit/78a977e71e4e669127ef408835879d1a222392a1)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-engine/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Ship-ready sprint: CI-only rendering pipeline \(prep/render/join\), R15 episode stack, pixel-fix verification](https://github.com/sahilstha0007/town-story-engine/commit/c59adb49ca4490339beca3732171034bdbd760d5)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 7-9 \(R6 cast\): scripts, plans, voice+timings, new faces \(daniel\_confused, vasco\_shock\)](https://github.com/sahilstha0007/town-story-engine/commit/78a977e71e4e669127ef408835879d1a222392a1)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-render/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
