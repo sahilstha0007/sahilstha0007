@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Rebooting is the sincerest form of flattery.
-> — *Every Arch user*
+> Talk is cheap. Show me the code.
+> — *Linus Torvalds*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-engine/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Ship-ready sprint: CI-only rendering pipeline \(prep/render/join\), R15 episode stack, pixel-fix verification](https://github.com/sahilstha0007/town-story-engine/commit/c59adb49ca4490339beca3732171034bdbd760d5)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 7-9 \(R6 cast\): scripts, plans, voice+timings, new faces \(daniel\_confused, vasco\_shock\)](https://github.com/sahilstha0007/town-story-render/commit/78a977e71e4e669127ef408835879d1a222392a1)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 7-9 \(R6 cast\): scripts, plans, voice+timings, new faces \(daniel\_confused, vasco\_shock\)](https://github.com/sahilstha0007/town-story-engine/commit/78a977e71e4e669127ef408835879d1a222392a1)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-render/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Trigger workflow indexing](https://github.com/sahilstha0007/town-story-render/commit/d2413d7d6ee02f16ee36430b863efa1b4c37abc5)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Jeju Tangerines one-shot: Ae-sun/Gwan-sik two-voice Kokoro narration, tangerine+cabbage props](https://github.com/sahilstha0007/town-story-engine/commit/404f9ce44af913be48c5e88e87cfeb6db8e720cf)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
