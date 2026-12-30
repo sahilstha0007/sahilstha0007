@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Rebooting is the sincerest form of flattery.
-> — *Every Arch user*
+> Talk is cheap. Show me the code.
+> — *Linus Torvalds*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Track Pokhara plans, notes and tools \(keep large renders and scratch ignored\)](https://github.com/sahilstha0007/town-story-engine/commit/434328dbbe9f835c76cc5a3986e75cd7ada2e169)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara realism S04: lake water v2 + motion drivers](https://github.com/sahilstha0007/town-story-engine/commit/090da99b268d20efaa8cade1f2622f28a1ab70d0)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 10-12 \(R6 cast\): scripts, plans, voice+timings, new bar set, zack\_sleepy face](https://github.com/sahilstha0007/town-story-render/commit/9f97a5a2c62d322f48517a694a6affa0b5652d1b)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Add Lookism chapters 4-6 \(R6 cast\): scripts, plans, voice+timings, new store set, 4 new faces, skip voice regen when com](https://github.com/sahilstha0007/town-story-engine/commit/e3b47bd1cfc446cfac953a22206cf572d788fd99)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add Lookism chapters 7-9 \(R6 cast\): scripts, plans, voice+timings, new faces \(daniel\_confused, vasco\_shock\)](https://github.com/sahilstha0007/town-story-render/commit/78a977e71e4e669127ef408835879d1a222392a1)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Track Pokhara plans, notes and tools \(keep large renders and scratch ignored\)](https://github.com/sahilstha0007/town-story-render/commit/434328dbbe9f835c76cc5a3986e75cd7ada2e169)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Keep Pokhara ignore rules inside pokhara/.gitignore; tidy scratch into pokhara/tmp](https://github.com/sahilstha0007/town-story-engine/commit/7673fcc488d81301b90fb39e527c3fd224c63507)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add render-github-action skill for GitHub Actions renders](https://github.com/sahilstha0007/town-story-render/commit/7f63f57a59939265e72d21b4fea4fa28bcdf758c)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara docs: pass 6](https://github.com/sahilstha0007/town-story-engine/commit/d7de20828c656090dde784b691474ff85c0da94f)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [proplib: add Phewa rowboats and Bullet motorbike props \(required by pokhara\_town set\)](https://github.com/sahilstha0007/town-story-render/commit/7f2adb7cc6b6c912c235e8f28ffbb2053a046fb2)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
