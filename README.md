@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Track Pokhara plans, notes and tools \(keep large renders and scratch ignored\)](https://github.com/sahilstha0007/town-story-render/commit/434328dbbe9f835c76cc5a3986e75cd7ada2e169)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Keep Pokhara ignore rules inside pokhara/.gitignore; tidy scratch into pokhara/tmp](https://github.com/sahilstha0007/town-story-engine/commit/7673fcc488d81301b90fb39e527c3fd224c63507)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Add render-github-action skill for GitHub Actions renders](https://github.com/sahilstha0007/town-story-render/commit/7f63f57a59939265e72d21b4fea4fa28bcdf758c)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara docs: pass 6](https://github.com/sahilstha0007/town-story-engine/commit/d7de20828c656090dde784b691474ff85c0da94f)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [proplib: add Phewa rowboats and Bullet motorbike props \(required by pokhara\_town set\)](https://github.com/sahilstha0007/town-story-render/commit/7f2adb7cc6b6c912c235e8f28ffbb2053a046fb2)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d Himalaya pass 5: layered forested hills, pooled foot mist, fresnel far-shore lake reflection \(mountain stays](https://github.com/sahilstha0007/town-story-render/commit/bc651b350753cacfe5136f9edfd6b4786444b7c3)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara docs: pass 7](https://github.com/sahilstha0007/town-story-render/commit/48936ed1e076061fe8ef72bc15f9319a70ff5543)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d Himalaya pass 4: satellite-luminance snow/rock mask, crisp rib edges, fake-relief alpenglow \(golden lit face,](https://github.com/sahilstha0007/town-story-render/commit/efc9c4cc019c8e1c34c893c94c51a58bcb11ce5f)
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d pass 6: snow-dominant alpine mask + warm sky/cloud bank, layered forest hills with soft shore mist, far-shore](https://github.com/sahilstha0007/town-story-render/commit/0b0f14760ccca4137cf54b7af3e5ea6b95ed4581)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara docs: pass 7](https://github.com/sahilstha0007/town-story-engine/commit/48936ed1e076061fe8ef72bc15f9319a70ff5543)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
