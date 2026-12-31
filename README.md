@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> Talk is cheap. Show me the code.
-> — *Linus Torvalds*
+> Any sufficiently advanced bug is indistinguishable from a feature.
+> — *Eric S. Raymond*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara docs: pass 6](https://github.com/sahilstha0007/town-story-render/commit/d7de20828c656090dde784b691474ff85c0da94f)
+- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Drop mid-lake Rani Ban ridge/stupa; commit Tal Barahi lush style used by pokhara\_town](https://github.com/sahilstha0007/town-story-engine/commit/4bff8cb6f6ad3d8f6e92ef157d086e15ea856d8c)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d Himalaya pass 5: layered forested hills, pooled foot mist, fresnel far-shore lake reflection \(mountain stays](https://github.com/sahilstha0007/town-story-render/commit/bc651b350753cacfe5136f9edfd6b4786444b7c3)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara docs: pass 7](https://github.com/sahilstha0007/town-story-render/commit/48936ed1e076061fe8ef72bc15f9319a70ff5543)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d Himalaya pass 4: satellite-luminance snow/rock mask, crisp rib edges, fake-relief alpenglow \(golden lit face,](https://github.com/sahilstha0007/town-story-render/commit/efc9c4cc019c8e1c34c893c94c51a58bcb11ce5f)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara 3d pass 6: snow-dominant alpine mask + warm sky/cloud bank, layered forest hills with soft shore mist, far-shore](https://github.com/sahilstha0007/town-story-render/commit/0b0f14760ccca4137cf54b7af3e5ea6b95ed4581)
-- **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara docs: pass 7](https://github.com/sahilstha0007/town-story-engine/commit/48936ed1e076061fe8ef72bc15f9319a70ff5543)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
