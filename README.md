@@ -118,8 +118,8 @@ _No signatures yet — [be the first!](https://github.com/sahilstha0007/sahilsth
 
 <!-- QUOTE:START -->
 > [!NOTE]
-> It works on my machine.
-> — *Every developer, eventually*
+> There are two hard things in CS: cache invalidation, naming things, and off-by-one errors.
+> — *Anonymous*
 <!-- QUOTE:END -->
 
 <details>
@@ -151,11 +151,11 @@ resolving dependencies... done.
 `● LIVE` — refreshed automatically by the profile workflow.
 
 <!-- RECENT_ACTIVITY:START -->
+- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara mountains: redesigned skyline, massif grade, foothills, far ranges, clouds, forest belt, aerial depth](https://github.com/sahilstha0007/town-story-render/commit/3a64709bf515904ddf188ff60f3bf8f974687a31)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara\_city drone showcase: clip, renderer, ambience, cloud workflow](https://github.com/sahilstha0007/town-story-render/commit/d2b2f3d9874149b0d113ae69b693e71ec25bd12d)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [Restore dense Himalayan skyline with emission-only snow/rock range material](https://github.com/sahilstha0007/town-story-engine/commit/6e2b525cc36df3da2d06856b305d1d91c0bfca19)
 - **[sahilstha0007/town-story-engine](https://github.com/sahilstha0007/town-story-engine)** — [pokhara mountains: redesigned skyline, massif grade, foothills, far ranges, clouds, forest belt, aerial depth](https://github.com/sahilstha0007/town-story-engine/commit/3a64709bf515904ddf188ff60f3bf8f974687a31)
 - **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [Phewa Lake waves/effects, widened shaped shoreline and 15 character realism features](https://github.com/sahilstha0007/town-story-render/commit/51a5561297a2fb517798b86901236ca16de77614)
-- **[sahilstha0007/town-story-render](https://github.com/sahilstha0007/town-story-render)** — [pokhara docs: pass 8](https://github.com/sahilstha0007/town-story-render/commit/fb9171ef50bf4de7440b628ce5d66df69052f80d)
 <!-- RECENT_ACTIVITY:END -->
 
 ---
